@@ -1,0 +1,267 @@
+/* Global Styles */
+:root {
+  --border-color: #000;
+  --border-strong: #000;
+  --text-primary: #000;
+  --text-secondary: #333;
+  --text-muted: #666;
+  --bg-white: #f5f5f5;
+  --bg-button: #e4e4e4;
+  --bg-page: #ececec;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Consolas", "Monaco", "Courier New", monospace;
+  background: #ececec;
+  color: #000;
+  min-height: 100vh;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+/* Button Styles */
+.btn,
+a.btn {
+  background: #e4e4e4;
+  color: #000;
+  border: 1px solid #000;
+  padding: 0.75rem 1.5rem;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  font-family: "Consolas", "Monaco", "Courier New", monospace;
+  transition: all 0.2s ease;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #d4d4d4;
+}
+
+.btn:active {
+  background: #c4c4c4;
+}
+
+.btn-primary {
+  background: #e4e4e4;
+}
+
+.btn-success {
+  background: #e4e4e4;
+}
+
+.btn-danger {
+  background: #e4e4e4;
+}
+
+.btn-warning {
+  background: #e4e4e4;
+}
+
+/* Form Styles */
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #000;
+  font-family: "Consolas", "Monaco", "Courier New", monospace;
+}
+
+.form-input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #000;
+  background: #f5f5f5;
+  color: #000;
+  font-size: 1rem;
+  font-family: "Consolas", "Monaco", "Courier New", monospace;
+  transition: border-color 0.2s;
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: #000;
+  background: #fff;
+}
+
+.form-input::placeholder {
+  color: #666;
+}
+
+/* Card Styles */
+.card {
+  background: #f5f5f5;
+  padding: 2rem;
+  border: 1px solid #000;
+  font-family: "Consolas", "Monaco", "Courier New", monospace;
+}
+
+.card-header {
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #000;
+  margin-bottom: 0.5rem;
+  font-family: "Consolas", "Monaco", "Courier New", monospace;
+}
+
+.card-subtitle {
+  color: #000;
+  font-size: 1rem;
+  font-family: "Consolas", "Monaco", "Courier New", monospace;
+}
+
+/* Container Styles */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.container-sm {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Grid Styles */
+.grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.grid-cols-1 {
+  grid-template-columns: 1fr;
+}
+
+.grid-cols-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.grid-cols-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.grid-cols-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* Flex Styles */
+.flex {
+  display: flex;
+}
+
+.flex-col {
+  flex-direction: column;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.gap-4 {
+  gap: 1rem;
+}
+
+.gap-6 {
+  gap: 1.5rem;
+}
+
+/* Text Styles */
+.text-center {
+  text-align: center;
+}
+
+.text-lg {
+  font-size: 1.125rem;
+}
+
+.text-xl {
+  font-size: 1.25rem;
+}
+
+.text-2xl {
+  font-size: 1.5rem;
+}
+
+.text-3xl {
+  font-size: 1.875rem;
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+.font-semibold {
+  font-weight: 600;
+}
+
+/* Spacing */
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+.mb-6 {
+  margin-bottom: 1.5rem;
+}
+
+.mb-8 {
+  margin-bottom: 2rem;
+}
+
+.mt-4 {
+  margin-top: 1rem;
+}
+
+.mt-6 {
+  margin-top: 1.5rem;
+}
+
+.mt-8 {
+  margin-top: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .grid-cols-2,
+  .grid-cols-3,
+  .grid-cols-4 {
+    grid-template-columns: 1fr;
+  }
+  
+  .nav-links {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .container {
+    padding: 1rem;
+  }
+}
+

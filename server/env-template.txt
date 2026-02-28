@@ -1,0 +1,22 @@
+# Database Configuration
+# Copy this file to .env - it's pre-configured to work with Docker
+
+# For Docker: use 'database' (Docker service name)
+# For manual setup: use 'localhost'
+DB_HOST=database
+DB_PORT=5432
+DB_NAME=rpg_db
+DB_USER=rpg_user
+DB_PASSWORD=1234
+
+# JWT Secret - pre-generated for development
+# Change this in production!
+JWT_SECRET=62973372c8c02b9bba301cca85b40bcd2d8ea12ca1a2f5011a815f39bc229e7c4d964cb0577fa66e5c6fb9ecb9dd9a9f83b648c2f6758090ceb84385ab9aa3b2
+
+# Server Configuration
+PORT=3000
+NODE_ENV=development
+
+# CORS Configuration
+FRONTEND_URL=http://localhost:5173
+
