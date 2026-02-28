@@ -2,24 +2,24 @@
 
 A browser-based RPG with user accounts, dungeon gameplay, inventory, shop, and leaderboard.
 
-#Game Images
+# Game Images
 
-###Registration
-[Registration Page](/Images/Registration.png)
+### Registration
+![Registration Page](Images/Registration.png)
 
-###Lobby
-[Home Page](/Images/HomePage.png)
-[Inventory Page](/Images/Inventory.png)
-[Leaderboard Page](/Images/Leaderboard.png)
-[Shop Page](/Images/Shop.png)
-[Profile Stats Page](/Images/ProfileStats.png)
+### Lobby
+![Home Page](Images/HomePage.png)
+![Inventory Page](Images/Inventory.png)
+![Leaderboard Page](Images/Leaderboard.png)
+![Shop Page](Images/Shop.png)
+![Profile Stats Page](Images/ProfileStats.png)
 
-###Game
-[Map](/Images/Map.png)
-[Fight](/Images/Fight.png)
-[Chest](/Images/Chest.png)
-[Death](/Images/Death.png)
-[Portal](/Images/Portal.png)
+### Game
+![Map](Images/Map.png)
+![Fight](Images/Fight.png)
+![Chest](Images/Chest.png)
+![Death](Images/Death.png)
+![Portal](Images/Portal.png)
 
 ---
 
